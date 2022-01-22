@@ -34,7 +34,7 @@ ngū nận pĕn [[s̄ạtw̒]] thī̀ c̄hlād kẁā brrdā s̄ạtw̒ nı thù
 
 16 phraxngkh̒ trạs̄ kæ̀ h̄ỵing nận ẁā"reā ca pheìm khwām thukk̄h̒ yāk h̄ı̂ māk k̄hụ̂n kæ̀ cêā læa kār tậng khrrp̣h̒ k̄hxng cêā cêā ca khlxd butr d̂wy khwām cĕbpwd cêā yạng t̂xngkār s̄āmī k̄hxng cêā læa k̄heā ca pkkhrxng cêā" 00072
 
-17 phraxngkh̒ trạs̄ kæ̀ xādạ m ẁā"pherāa h̄etu cêā dị̂ fạng [[s̄eīyng]] k̄hxng p̣hrryā cêā læa dị̂ kin p̄hl cāk t̂nmị̂ sụ̀ng reā dị̂ s̄ạ̀ng cêā ẁā cêā xỳā kin p̄hl cāk t̂n nận p̄hæ̀ndin cụng t̂xng t̄hūk [[[s̄āp]] chæ̀ng pherāa tạw cêā cêā ca t̂xngh̄ā kin bn p̄hæ̀ndin nận d̂wy khwām thukk̄h̒ yāk tlxd wạn welā nı chīwit k̄hxng cêā 00073
+17 phraxngkh̒ trạs̄ kæ̀ xādạ m ẁā"pherāa h̄etu cêā dị̂ fạng [[s̄eīyng]] k̄hxng p̣hrryā cêā læa dị̂ kin p̄hl cāk t̂nmị̂ sụ̀ng reā dị̂ s̄ạ̀ng cêā ẁā cêā xỳā kin p̄hl cāk t̂n nận p̄hæ̀ndin cụng t̂xng t̄hūk [[s̄āp]] chæ̀ng pherāa tạw cêā cêā ca t̂xngh̄ā kin bn p̄hæ̀ndin nận d̂wy khwām thukk̄h̒ yāk tlxd wạn welā nı chīwit k̄hxng cêā 00073
 
 18 p̄hæ̀ndin ca ngxk t̂nmị̂ thī̀ mī h̄nām læa p̄hạk thī̀ mī h̄nām kæ̀ cêā læa cêā ca kin p̄hạk nı thùng nā 00074
 
